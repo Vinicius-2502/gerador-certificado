@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxanium:wght@200..800&display=swap');
+
+.menu-certificado{
+    max-width: 800px;
+}
+
+.btn-voltar{
+    gap: 6px;
+    cursor: pointer;
+}
+
+.btn-voltar p{
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0;
+    vertical-align: middle;
+    color: #64748b;
+}
+
+.btn-voltar i{
+    font-size: 14px;
+    color: #64748b;
+}
+
+.certificado{
+    margin-top: 32px;
+    background: url("../../../../public/certificate/certificate_bg.png") no-repeat center/cover ;
+    width: 800px;
+    height: 550px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.conteudo-certificado{
+    width: 720px;
+    height: 470px;
+    background-color: #fff;
+    border-radius: 8px;
+    position: relative;
+}
+
+.conteudo-certificado p{
+    margin: 0;
+}
+
+.icone-medalha{
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 1;
+}
+
+.info-certificado{
+    margin: 64px 40px 48px 40px;
+    gap: 20px;
+}
+
+.titulo-subtitulo-certificado h1{
+    text-align: center;
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 160%;
+    letter-spacing: 2.4px;
+    color: #1a2856;
+}
+
+.titulo-subtitulo-certificado p{
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 160%;
+    letter-spacing: 0;
+    text-align: center;
+    margin: 0;
+    color: #121621;
+}
+
+.nome-aluno{
+    font-family: "Dancing Script";
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 80px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #3b5ac2;
+}
+
+.lista-atividades-titulo{
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 160%;
+    letter-spacing: 0;
+    text-align: center;
+    color: #121621;
+    margin-bottom: 8px !important;
+}
+
+.lista-atividades-p{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 160%;
+    letter-spacing: 0;
+    text-align: center;
+    color: #121621;
+}
+
+.data-emissao{
+    color: #121621;
+    font-weight: 700;
+    font-size: 11.2px;
+    line-height: 160%;
+    letter-spacing: 0;
+    text-align: center;
+    
+}
+
+.assinatura-img{
+    height: 64px;
+    width: 64px;
+    position: absolute;
+    bottom: 24px;
+    right: 40px;
+}

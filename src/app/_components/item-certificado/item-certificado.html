@@ -4,6 +4,9 @@
             <div class="fw-bold nome-aluno">Nome do aluno</div>
             <small class="small-date">Gerado em 08/12/25</small>
         </div>
-        <app-secondary-button></app-secondary-button>
+        <app-secondary-button 
+        [textoBotao]="'Ver'"
+        (click) = "redirecionarcertificado()">
+    </app-secondary-button>
     </div>
 </div>

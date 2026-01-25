@@ -1,5 +1,5 @@
 <div class="d-flex flex-column align-items-center">
-    <div class="content-titles"> 
+    <div class="content-titles">
     <h1 class="fw-bold custom-title">Certificados gerados</h1>
     <p class="mb-4 custom-subtitle">Visualize todos os certificados gerados</p>
 </div>
@@ -10,7 +10,10 @@
         <h3 class="card-title">Nenhum certificado gerado</h3>
         <p class="card-subtitle">Gere certificados para consultar o historico </p>
     </div>
-    <app-secondary-button></app-secondary-button>
+    <app-secondary-button
+    [textoBotao]="'Gerar certificado'"
+    routerLink="/certificado/novo"
+    ></app-secondary-button>
 </div> -->
 
 <div class="list-certificates w-100">

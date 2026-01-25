@@ -1,4 +1,6 @@
-<button class="custom-button">
-  <i class="ph ph-plus"></i>
-  botão secundário
+<button class="custom-button" [ngStyle] = "disabled ? {'opacity' : '50%'} : {}">
+  @if (iconClass) {
+    <i class= "{{ iconClass }}"></i>
+  }
+  {{ textoBotao }}
 </button>

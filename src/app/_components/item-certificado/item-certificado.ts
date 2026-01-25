@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 import { SecondaryButton } from '../secondary-button/secondary-button';
 import { Router, RouterLink } from "@angular/router";
 
@@ -9,7 +9,9 @@ import { Router, RouterLink } from "@angular/router";
   styleUrl: './item-certificado.css'
 })
 export class ItemCertificado {
-  id: string = "6"
+  @Input() id: string = ''
+  @Input() nomeAluno: string = ''
+  @Input() dataEmissao: string = ''
 
   constructor(private router: Router){}
   redirecionarcertificado(){

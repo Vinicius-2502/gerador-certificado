@@ -9,7 +9,7 @@ export class CertificadoService {
 
 
   adicionarCertificado( certificadoInfo : Certificado){
-    this.certificados.push({ ... certificadoInfo})
+    this.certificados.unshift({ ... certificadoInfo})
     localStorage.setItem('certificados', JSON.stringify(this.certificados))
   }
 }

@@ -4,10 +4,12 @@
           <i class="ph ph-arrow-left"></i>
           <p class="m-0 c-pointer">Voltar</p>
     </div>
-    <app-secondary-button></app-secondary-button>
+    <app-secondary-button (click)="downloadCertificado()" iconClass="ph ph-download-simple" textoBotao="Download"></app-secondary-button>
     </div>
-    <div class="certificado d-flex justify-content-center align-items-center">
-        <img 
+
+    @if (certificado) {
+    <div #certificadoContainer class="certificado d-flex justify-content-center align-items-center">
+        <img
         class="icone-medalha"
         src="certificate/certificate_ribbon.png"
         alt="ícone de medalha">
@@ -18,13 +20,16 @@
                     <h1>CERTIFICADO DE CONCLUSÃO</h1>
                     <p>este certificado comprova que </p>
                 </div>
-                    <p class="nome-aluno">Ana Silva Lopes</p>
+                    <p class="nome-aluno">{{certificado.nome}}</p>
                 <div>
                     <p class="lista-atividades-titulo">Concluiu com sucesso as seguintes atividades: </p>
-                    <p class="lista-atividades-p">Introdução ao Angular, Configuração com Angular CLI, Criação de componentes reutilizáveis, Manipulação de dados, Implementação de data binding, Criação de rotas com Angular Router, Consumo de APIs REST</p>
+                    <p class="lista-atividades-p">{{certificado.atividades.join(', ')}}</p>
                 </div>
             </div>
-            <p class="data-emissao">Emitido em 25/04/2025</p>
+            <p class="data-emissao">Emitido em {{certificado.dataEmissao}}</p>
         </div>
     </div>
+    }
+
+
 </div>

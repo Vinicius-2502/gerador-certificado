@@ -9,12 +9,6 @@ import { RouterLink, RouterLinkActive } from "@angular/router";
   styleUrl: './navbar.css'
 })
 
-export class Navbar implements OnInit{
-ngOnInit(): void {
-  this.mensagem()
-}
+export class Navbar{
 
-mensagem(){
-   console.log('Componente iniciado (dentro da função)')
-}
 }
